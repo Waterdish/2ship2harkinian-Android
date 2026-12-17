@@ -358,11 +358,8 @@ public class MainActivity extends SDLActivity{
     private FrameLayout leftJoystick;
     private ImageView leftJoystickKnob;
     private View overlayView;
-    // Keep track of whether the controller controls are hidden.
     private boolean controlsHidden;
-    // Run the eye button timeout on the main thread.
     private final Handler overlayHandler = new Handler(Looper.getMainLooper());
-    // Hide the eye after its temporary reveal while controls remain hidden.
     private final Runnable hideToggleButton = () -> {
         if (controlsHidden) {
             buttonToggle.setVisibility(View.GONE);
